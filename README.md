@@ -4,7 +4,7 @@ Mac 選單列上的錄音小工具：把**某個 App 的聲音**和**你的麥�
 
 *A free macOS menu bar app that records an app's audio and your microphone into one file. The interface is in Traditional Chinese.*
 
-<img src="docs/panel.png" width="416" alt="Audio Recording Assistant 的錄音面板">
+<img src="docs/screenshot-1.0.png" width="416" alt="Audio Recording Assistant 的錄音面板">
 
 ## 功能
 

@@ -1,5 +1,5 @@
 // 替面板截圖加上底色，做成 README 用的圖（深色、淺色網頁都看得清楚）。
-// 用法：swift scripts/make-screenshot.swift <--render-panel 產生的 panel-light.png> docs/panel.png
+// 用法：swift scripts/make-screenshot.swift <--render-panel 產生的 panel-light.png> docs/screenshot-1.0.png
 // 底色取自 App 圖示：紫＝App 的聲音，橘＝麥克風，兩色融合＝錄成同一個檔案。
 import AppKit
 
