@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>local.audio-recording-assistant</string>
+    <key>CFBundleName</key>
+    <string>Audio Recording Assistant</string>
+    <key>CFBundleDisplayName</key>
+    <string>Audio Recording Assistant</string>
+    <key>CFBundleExecutable</key>
+    <string>AudioRecordingAssistant</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_TW</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>錄音時把你的麥克風聲音一起錄進檔案。</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>錄下你選擇的 App（例如會議或課程）播放的聲音。</string>
+</dict>
+</plist>
